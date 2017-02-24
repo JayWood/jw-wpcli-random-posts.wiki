@@ -1,3 +1,7 @@
+Admittedly I suck at documentation, but I do my best. Below is a list of the options for post generation. If you feel I've not completely covered everything, feel free to create a PR.
+
+---------------------------------
+
 ## Generate Options
 
 >wp jw-random posts <options>
